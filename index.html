@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prophet OS for Mac</title>
+<meta name="description" content="Prophet OS: your acquisitions desk on your Mac. Investors, calls, daily Salesforce pulls and best matches.">
+<meta name="robots" content="noindex">
+<style>
+:root{--ink:#05070c;--s:#11151d;--l:#252c38;--t:#e9eef5;--m:#9aa6b6;--g:#f5b942;--c:#22d3ee}
+*{box-sizing:border-box}body{margin:0;background:var(--ink);color:var(--t);font:16px/1.55 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+main{max-width:980px;margin:0 auto;padding:56px 22px 80px}
+h1{font-size:44px;line-height:1.1;margin:0 0 12px;letter-spacing:-.02em}h2{font-size:24px;margin:0 0 16px}
+.lead{color:var(--m);font-size:19px;max-width:620px;margin:0 0 28px}
+.dl{display:inline-flex;align-items:center;gap:12px;background:var(--g);color:#000;font-weight:700;font-size:20px;padding:18px 30px;border-radius:14px;text-decoration:none;box-shadow:0 10px 30px #f5b94233}
+.dl:hover{filter:brightness(1.06)}.small{color:var(--m);font-size:14px;margin-top:10px}
+section{margin-top:64px}
+.invite{display:none;margin-top:28px;border:1px solid #f5b94266;background:#f5b9420f;border-radius:14px;padding:16px 18px}
+.invite code{display:block;margin:8px 0;word-break:break-all;background:#0009;border-radius:8px;padding:10px;font-size:13px}
+button{font:inherit;cursor:pointer;border:1px solid var(--l);background:#ffffff0d;color:var(--t);border-radius:10px;padding:8px 14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}@media(max-width:760px){.grid{grid-template-columns:1fr}h1{font-size:34px}}
+.card{background:var(--s);border:1px solid var(--l);border-radius:16px;padding:14px}
+.card p{margin:10px 2px 2px}.n{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:13px;background:var(--c);color:#000;font-weight:700;margin-right:6px}
+svg{width:100%;height:auto;display:block;border-radius:10px}
+.what{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}@media(max-width:760px){.what{grid-template-columns:1fr}}
+.what div{background:var(--s);border:1px solid var(--l);border-radius:14px;padding:16px}.what b{display:block;margin-bottom:4px}
+.what span{color:var(--m)}footer{margin-top:64px;color:var(--m);font-size:14px}
+</style></head><body><main>
+<h1>Prophet OS for Mac</h1>
+<p class="lead">Your acquisitions desk: today's Salesforce properties, the investors who fit each one, and your call list. Set up in about 10 minutes.</p>
+<a class="dl" href="https://github.com/ElRuz/prophet-os-releases/releases/latest/download/Prophet-OS-mac.dmg">
+  <svg width="22" height="22" viewBox="0 0 24 24" style="width:22px"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16" fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Download for Mac</a>
+<p class="small">Apple silicon Macs (M1 or newer), macOS 13 or later · free for the team · updates itself</p>
+
+<div class="invite" id="invite">
+  <b>You have a team invite.</b> After you install and open Prophet OS, it asks for this link. It's copied when you press the button:
+  <code id="inv"></code><button id="copy">Copy my invite link</button>
+</div>
+
+<section>
+<h2>Install in 3 steps</h2>
+<div class="grid">
+ <div class="card">
+  <svg viewBox="0 0 300 170"><rect width="300" height="170" fill="#e9edf3"/><rect x="0" y="0" width="300" height="22" fill="#d5dbe4"/><circle cx="13" cy="11" r="4" fill="#f87171"/><circle cx="26" cy="11" r="4" fill="#fbbf24"/><circle cx="39" cy="11" r="4" fill="#34d399"/>
+   <rect x="46" y="58" width="60" height="60" rx="14" fill="#0b0f16"/><text x="76" y="95" fill="#f5b942" font-size="24" font-weight="700" text-anchor="middle" font-family="system-ui">P</text><text x="76" y="136" font-size="10" text-anchor="middle" fill="#0f172a" font-family="system-ui">Prophet OS</text>
+   <path d="M118 88h56" stroke="#0891b2" stroke-width="5" stroke-linecap="round"/><path d="M166 76l14 12-14 12" fill="none" stroke="#0891b2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+   <rect x="194" y="58" width="60" height="60" rx="10" fill="#60a5fa"/><text x="224" y="94" fill="#fff" font-size="22" text-anchor="middle" font-family="system-ui">A</text><text x="224" y="136" font-size="10" text-anchor="middle" fill="#0f172a" font-family="system-ui">Applications</text></svg>
+  <p><span class="n">1</span>Open the download and <b>drag Prophet OS onto Applications</b>.</p></div>
+ <div class="card">
+  <svg viewBox="0 0 300 170"><rect width="300" height="170" fill="#e9edf3"/><rect x="50" y="24" width="200" height="122" rx="14" fill="#fff" stroke="#cbd5e1"/>
+   <rect x="128" y="36" width="44" height="44" rx="10" fill="#0b0f16"/><text x="150" y="65" fill="#f5b942" font-size="18" font-weight="700" text-anchor="middle" font-family="system-ui">P</text>
+   <text x="150" y="98" font-size="11" font-weight="600" text-anchor="middle" fill="#0f172a" font-family="system-ui">"Prophet OS" Not Opened</text>
+   <rect x="72" y="112" width="74" height="22" rx="6" fill="#2563eb"/><text x="109" y="127" font-size="11" fill="#fff" text-anchor="middle" font-family="system-ui">Done</text>
+   <rect x="154" y="112" width="74" height="22" rx="6" fill="#e2e8f0"/><text x="191" y="127" font-size="10" fill="#334155" text-anchor="middle" font-family="system-ui">Move to Trash</text>
+   <rect x="68" y="108" width="82" height="30" rx="8" fill="none" stroke="#f59e0b" stroke-width="3"/></svg>
+  <p><span class="n">2</span>Open <b>Prophet OS</b> from Applications. Your Mac says it can't check it: click <b>Done</b> (not Trash).</p></div>
+ <div class="card">
+  <svg viewBox="0 0 300 170"><rect width="300" height="170" fill="#e9edf3"/><rect x="0" y="0" width="84" height="170" fill="#dfe4ec"/>
+   <text x="10" y="40" font-size="10" fill="#334155" font-family="system-ui">General</text><rect x="4" y="52" width="76" height="18" rx="5" fill="#2563eb"/><text x="10" y="65" font-size="10" fill="#fff" font-family="system-ui">Privacy &amp; Security</text>
+   <text x="98" y="40" font-size="12" font-weight="600" fill="#0f172a" font-family="system-ui">Security</text>
+   <text x="98" y="70" font-size="10" fill="#334155" font-family="system-ui">"Prophet OS" was blocked to protect</text><text x="98" y="84" font-size="10" fill="#334155" font-family="system-ui">your Mac.</text>
+   <rect x="196" y="98" width="86" height="24" rx="6" fill="#fff" stroke="#94a3b8"/><text x="239" y="114" font-size="11" fill="#0f172a" text-anchor="middle" font-family="system-ui">Open Anyway</text>
+   <rect x="191" y="93" width="96" height="34" rx="8" fill="none" stroke="#f59e0b" stroke-width="3"/></svg>
+  <p><span class="n">3</span> menu → <b>System Settings → Privacy &amp; Security</b> → scroll down → <b>Open Anyway</b>, then type your Mac password. Only the first time.</p></div>
+</div>
+<p class="small">Why: the app isn't sold in the App Store, so macOS asks you once. (Older Macs: right-click Prophet OS → Open also works.)</p>
+</section>
+
+<section>
+<h2>What it does, in 60 seconds</h2>
+<div class="what">
+ <div><b>Every morning: today's properties</b><span>It reads Salesforce Available properties for you (in your own Chrome, with your own login) and lists them in the app.</span></div>
+ <div><b>Who to call for each one</b><span>It matches each property to the investors whose buy box fits: price, area, rehab, strategy.</span></div>
+ <div><b>Your call list, ready</b><span>Follow-ups due, promises from your notes ("call back Thursday"), and reminders that pop up on time.</span></div>
+ <div><b>No double calls on the team</b><span>A shared Lead Registry: if another rep already has a phone number, the app tells you before you add it.</span></div>
+ <div><b>On your iPhone too</b><span>Open it from your phone over your own private connection (Tailscale). A PIN always protects it.</span></div>
+ <div><b>Your data stays yours</b><span>Investors, calls and notes live on your Mac. The app never types or stores passwords and only reads Salesforce, NTREIS and Forewarn.</span></div>
+</div>
+</section>
+<footer>Prophet OS · for the Prophet Homes acquisitions team · stuck? In the app, every setup step has an "I'm stuck" button.</footer>
+</main>
+<script>
+// The button downloads the newest published build (incl. a pre-release under test); else the latest link.
+fetch("https://api.github.com/repos/ElRuz/prophet-os-releases/releases?per_page=5").then(function(r){return r.json()}).then(function(list){
+  for(var i=0;i<list.length;i++){if(list[i].draft)continue;var a=(list[i].assets||[]).filter(function(x){return x.name==="Prophet-OS-mac.dmg"})[0];
+    if(a){document.querySelector(".dl").href=a.browser_download_url;document.querySelector(".small").textContent="Version "+list[i].tag_name.replace(/^v/,"")+" · Apple silicon Macs (M1 or newer), macOS 13 or later · updates itself";return}}
+}).catch(function(){});
+(function(){var h=new URLSearchParams(location.hash.slice(1));if(!h.get("t")||!h.get("c"))return;
+var link=location.href;document.getElementById("inv").textContent=link;document.getElementById("invite").style.display="block";
+document.getElementById("copy").onclick=function(){navigator.clipboard.writeText(link).then(function(){document.getElementById("copy").textContent="Copied ✓"})};})();
+</script>
+</body></html>
